@@ -6,7 +6,7 @@ Bộ sưu tập tiện ích LISP cho AutoCAD: **112 file `.lsp` (mã nguồn Aut
 
 | Tệp | Nội dung |
 |---|---|
-| [`TRA_CUU_LISP_AUTOCAD.html`](TRA_CUU_LISP_AUTOCAD.html) | Ứng dụng tra cứu trực quan: ô tìm kiếm + nút copy lệnh 1 click |
+| [`TRA_CUU_LISP_AUTOCAD.html`](TRA_CUU_LISP_AUTOCAD.html) | Ứng dụng tra cứu trực quan: ô tìm kiếm + nút copy lệnh 1 click — [mở online](https://hoangduong314.github.io/autocad-lisp-library/TRA_CUU_LISP_AUTOCAD.html) |
 | [`DANH_SACH_LISP_AUTOCAD.md`](DANH_SACH_LISP_AUTOCAD.md) | Danh sách đầy đủ theo nhóm chức năng (Block, Dimension & Leader, Text & Font, Hatch, Polyline, Layer, In ấn, Trắc địa…) |
 | [`TRA_CUU_LISP_AUTOCAD.csv`](TRA_CUU_LISP_AUTOCAD.csv) | Cùng dữ liệu, mở bằng Excel |
 
