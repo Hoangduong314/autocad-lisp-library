@@ -1,6 +1,6 @@
 # ⚡ BẢNG TRA CỨU LISP AUTOCAD & PHÍM TẮT
 
-> 124 tiện ích · tự sinh lúc 16/12/2026 — đừng sửa tay, sửa `TRA_CUU_LISP_AUTOCAD.csv` rồi chạy `python tools/build_catalog.py`.
+> 125 tiện ích · tự sinh lúc 16/12/2026 — đừng sửa tay, sửa `TRA_CUU_LISP_AUTOCAD.csv` rồi chạy `python tools/build_catalog.py`.
 > Bảng tra cứu trực quan (tìm kiếm, copy lệnh, tải từng file): [`TRA_CUU_LISP_AUTOCAD.html`](TRA_CUU_LISP_AUTOCAD.html) · [CSV cho Excel](TRA_CUU_LISP_AUTOCAD.csv)
 
 **Cách cài:** `APPLOAD` (hoặc kéo thả file vào AutoCAD) → chọn file `.lsp` / `.vlx` / `.fas`. Muốn tự nạp mỗi lần mở CAD: `APPLOAD` → *Startup Suite*.
@@ -14,7 +14,7 @@
 - [Polyline & Hình học (16)](#polyline--hình-học)
 - [Layer & Hiển thị (7)](#layer--hiển-thị)
 - [In ấn tự động (3)](#in-ấn-tự-động)
-- [Trắc địa & Tọa độ (2)](#trắc-địa--tọa-độ)
+- [Trắc địa & Tọa độ (3)](#trắc-địa--tọa-độ)
 - [Kiến trúc - Kết cấu (3)](#kiến-trúc---kết-cấu)
 - [Đánh số tự động (1)](#đánh-số-tự-động)
 - [Dọn dẹp & Tối ưu (3)](#dọn-dẹp--tối-ưu)
@@ -141,6 +141,7 @@
 |---|---|---|
 | `TD` | [TD_Lay_Toa_Do_VN2000.vlx](TD_Lay_Toa_Do_VN2000.vlx) | Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng. |
 | `TD2PL` | [TD2PL_TD2PL.lsp](TD2PL_TD2PL.lsp) | Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng. |
+| `ZZTEST` | [ZZ_TestDummy.lsp](ZZ_TestDummy.lsp) | Lisp thu de kiem tra tu cap nhat bang tra cuu. |
 
 ## Kiến trúc - Kết cấu
 

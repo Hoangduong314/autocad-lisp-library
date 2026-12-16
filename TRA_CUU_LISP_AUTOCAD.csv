@@ -79,47 +79,48 @@
 78,TPL,TPL_Print_Multiple_Sheets.vlx,TPL_Print_Multiple_Sheets.vlx,In ấn tự động,Tự động nhận diện khung tên và in ấn hàng loạt bản vẽ (Model & Layout) cực nhanh.
 79,TD,TD_Lay_Toa_Do_VN2000.vlx,TD_Lay_Toa_Do_VN2000.vlx,Trắc địa & Tọa độ,"Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng."
 80,TD2PL,TD2PL_TD2PL.lsp,TD2PL_TD2PL.lsp,Trắc địa & Tọa độ,"Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng."
-81,CX,CX_CuaXoa.lsp,CX_CuaXoa.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
-82,GAP,GAP_CatNetGiao.lsp,GAP_CatNetGiao.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
-83,NC,NC_NetCat.lsp,NC_NetCat.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
-84,NumInc,NINC_NumIncV3-3.lsp,NINC_NumIncV3-3.lsp,Đánh số tự động,Đánh số thứ tự tự động tăng dần (Number Increment) cho Text/Block.
-85,APU,APU_AutoPurge_AllDrawings.lsp,APU_AutoPurge_AllDrawings.lsp,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
-86,AV,AV_AutoCAD_AntiVirus_Protection.fas,AV_AutoCAD_AntiVirus_Protection.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
-87,PDI,PDI_PurgeDictionaryItems.fas,PDI_PurgeDictionaryItems.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
-88,FLAT,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,Hình học 2D/3D,Đưa toàn bộ cao độ Z của mọi đối tượng về mặt phẳng Z=0 phẳng tuyệt đối.
-89,BFIND,BFIND_BFindV2-0.lsp,BFIND_BFindV2-0.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
-90,CS,CS_CreateSimilar.lsp,Favorite/CS_CreateSimilar.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
-91,SBB,SBB_ScaleBB.vlx,SBB_ScaleBB.vlx,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
-92,AF,AF_LengthAreaFieldV1-3.lsp,AF_LengthAreaFieldV1-3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-93,layset / LAYLCK / LAYULK / LK,BL-TL_LispTatLop.lsp,BL-TL_LispTatLop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-94,BoxObj,BOX_BoxObj.lsp,BOX_BoxObj.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-95,c2er,C2E_CircleToEllipse.lsp,C2E_CircleToEllipse.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-96,C2L,C2L_Copy2LayoutsV1-1.lsp,C2L_Copy2LayoutsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-97,chuyendoifont,CFU_Chuyen unicode.lsp,CFU_Chuyen unicode.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-98,CKC,CKC_ChenKhoangCach.lsp,CKC_ChenKhoangCach.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-99,COUNT,COUNT_CountV1-5.lsp,COUNT_CountV1-5.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-100,CPS,CPS_CopyGiaSo.lsp,CPS_CopyGiaSo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-101,CS,CS_ChainSelV1-1.lsp,Favorite/CS_ChainSelV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-102,D1,D1_Lisp_Cua.lsp,D1_Lisp_Cua.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-103,DF,DF_CopyOffset_DF.lsp,DF_CopyOffset_DF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-104,DynOff,DO_DynOffV2-1.lsp,DO_DynOffV2-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-105,fieldobjects,FO_FieldObjectsV1-1.lsp,FO_FieldObjectsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-106,FOO,FOO_Foo.lsp,FOO_Foo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-107,GG,GG_gg.lsp,GG_gg.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-108,HA1 / HA2,HA_ha1_ha2.lsp,HA_ha1_ha2.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-109,IST,IST_ist.lsp,IST_ist.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-110,LCON,LCON_LispConlection.vlx,LCON_LispConlection.vlx,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-111,MM,MM_MakeMore.lsp,MM_MakeMore.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-112,jj,NPL_NoiPL.lsp,NPL_NoiPL.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-113,PTM,PTM_PtManagerV2-4.lsp,PTM_PtManagerV2-4.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-114,RLTF,RLTF_RLTF.lsp,RLTF_RLTF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-115,90 / -90 / 45 / -45,RO_XoayGocNhanh_Lisp3.lsp,RO_XoayGocNhanh_Lisp3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-116,RSC,RSC_Reset_Scale.lsp,RSC_Reset_Scale.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-117,SPIN,SPIN_SPIN.lsp,SPIN_SPIN.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-118,SSD,SSD_SSD.lsp,SSD_SSD.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-119,STT,STT_stt.lsp,STT_stt.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-120,12 / LAYSET / LAYCUR / 2,TH_Lisp_Cad_Tong_Hop.lsp,TH_Lisp_Cad_Tong_Hop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-121,TKH,TKH_tkh_do_ha.lsp,TKH_tkh_do_ha.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-122,TKK,TKK_tkk.lsp,TKK_tkk.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-123,TL,TL_TinhChieuDai_tl.lsp,TL_TinhChieuDai_tl.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
-124,XR,XR_XrefRename.lsp,XR_XrefRename.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+81,ZZTEST,ZZ_TestDummy.lsp,ZZ_TestDummy.lsp,Trắc địa & Tọa độ,Lisp thu de kiem tra tu cap nhat bang tra cuu.
+82,CX,CX_CuaXoa.lsp,CX_CuaXoa.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+83,GAP,GAP_CatNetGiao.lsp,GAP_CatNetGiao.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+84,NC,NC_NetCat.lsp,NC_NetCat.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+85,NumInc,NINC_NumIncV3-3.lsp,NINC_NumIncV3-3.lsp,Đánh số tự động,Đánh số thứ tự tự động tăng dần (Number Increment) cho Text/Block.
+86,APU,APU_AutoPurge_AllDrawings.lsp,APU_AutoPurge_AllDrawings.lsp,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+87,AV,AV_AutoCAD_AntiVirus_Protection.fas,AV_AutoCAD_AntiVirus_Protection.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+88,PDI,PDI_PurgeDictionaryItems.fas,PDI_PurgeDictionaryItems.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+89,FLAT,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,Hình học 2D/3D,Đưa toàn bộ cao độ Z của mọi đối tượng về mặt phẳng Z=0 phẳng tuyệt đối.
+90,BFIND,BFIND_BFindV2-0.lsp,BFIND_BFindV2-0.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+91,CS,CS_CreateSimilar.lsp,Favorite/CS_CreateSimilar.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+92,SBB,SBB_ScaleBB.vlx,SBB_ScaleBB.vlx,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+93,AF,AF_LengthAreaFieldV1-3.lsp,AF_LengthAreaFieldV1-3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+94,layset / LAYLCK / LAYULK / LK,BL-TL_LispTatLop.lsp,BL-TL_LispTatLop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+95,BoxObj,BOX_BoxObj.lsp,BOX_BoxObj.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+96,c2er,C2E_CircleToEllipse.lsp,C2E_CircleToEllipse.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+97,C2L,C2L_Copy2LayoutsV1-1.lsp,C2L_Copy2LayoutsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+98,chuyendoifont,CFU_Chuyen unicode.lsp,CFU_Chuyen unicode.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+99,CKC,CKC_ChenKhoangCach.lsp,CKC_ChenKhoangCach.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+100,COUNT,COUNT_CountV1-5.lsp,COUNT_CountV1-5.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+101,CPS,CPS_CopyGiaSo.lsp,CPS_CopyGiaSo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+102,CS,CS_ChainSelV1-1.lsp,Favorite/CS_ChainSelV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+103,D1,D1_Lisp_Cua.lsp,D1_Lisp_Cua.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+104,DF,DF_CopyOffset_DF.lsp,DF_CopyOffset_DF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+105,DynOff,DO_DynOffV2-1.lsp,DO_DynOffV2-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+106,fieldobjects,FO_FieldObjectsV1-1.lsp,FO_FieldObjectsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+107,FOO,FOO_Foo.lsp,FOO_Foo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+108,GG,GG_gg.lsp,GG_gg.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+109,HA1 / HA2,HA_ha1_ha2.lsp,HA_ha1_ha2.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+110,IST,IST_ist.lsp,IST_ist.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+111,LCON,LCON_LispConlection.vlx,LCON_LispConlection.vlx,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+112,MM,MM_MakeMore.lsp,MM_MakeMore.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+113,jj,NPL_NoiPL.lsp,NPL_NoiPL.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+114,PTM,PTM_PtManagerV2-4.lsp,PTM_PtManagerV2-4.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+115,RLTF,RLTF_RLTF.lsp,RLTF_RLTF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+116,90 / -90 / 45 / -45,RO_XoayGocNhanh_Lisp3.lsp,RO_XoayGocNhanh_Lisp3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+117,RSC,RSC_Reset_Scale.lsp,RSC_Reset_Scale.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+118,SPIN,SPIN_SPIN.lsp,SPIN_SPIN.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+119,SSD,SSD_SSD.lsp,SSD_SSD.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+120,STT,STT_stt.lsp,STT_stt.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+121,12 / LAYSET / LAYCUR / 2,TH_Lisp_Cad_Tong_Hop.lsp,TH_Lisp_Cad_Tong_Hop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+122,TKH,TKH_tkh_do_ha.lsp,TKH_tkh_do_ha.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+123,TKK,TKK_tkk.lsp,TKK_tkk.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+124,TL,TL_TinhChieuDai_tl.lsp,TL_TinhChieuDai_tl.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+125,XR,XR_XrefRename.lsp,XR_XrefRename.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
