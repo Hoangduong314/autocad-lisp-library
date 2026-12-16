@@ -1,0 +1,40 @@
+;; free lisp from cadviet.com
+;;; this lisp was downloaded from http://www.cadviet.com/forum/index.php?showtopic=62379
+;Doan Van Ha - CADViet.com - Ngay 01-03-2012
+;Muc dich: Ghi text chieu dai hoac dien tich vao giua doi tuong.
+;----- Lay chieu dai
+(defun C:HA1()
+(command "undo" "be")
+(vl-load-com)
+(setq ent (car (entsel "\nChon Text chuan: ")))
+(princ "\nChon cac duong thang de lay chieu dai...")
+(setq ss (ssget '((0 . "LINE"))))
+(setq objlst (mapcar 'vlax-ename->vla-object (setq entlst (vl-remove-if 'listp (mapcar 'cadr (ssnamex ss))))))
+(setq i 0)
+(repeat (length objlst)
+  (setq obj (nth i objlst)
+        	i (1+ i)
+        	cd (vla-get-Length obj)
+        	pg (vlax-curve-getPointAtDist obj (* cd 0.5)))
+  (entmake (list (cons 0 "TEXT") (cons 10 pg) (assoc 7 (entget ent)) (assoc 40 (entget ent)) (cons 1 (rtos cd 2 0)))))
+(command "undo" "end")
+(princ))
+;----- Lay dien tich
+(defun C:HA2()
+(command "undo" "be")
+(vl-load-com)
+(setq ent (car (entsel "\nChon Text chuan: ")))
+(princ "\nChon cac hinh chu nhat de lay dien tich...")
+(setq ss (ssget '((-4 . "<AND") (0 . "LWPOLYLINE") (-4 . "<OR") (90 . 4) (90 . 5) (-4 . "OR>") (-4 . "AND>"))))
+(setq objlst (mapcar 'vlax-ename->vla-object (setq entlst (vl-remove-if 'listp (mapcar 'cadr (ssnamex ss))))))
+(setq i 0)
+(repeat (length objlst)
+  (setq obj (nth i objlst)
+        	i (1+ i)
+        	dt (vla-get-Area obj)
+        	pg (vlax-get (car (vlax-invoke (vla-get-modelspace (vla-get-activedocument (vlax-get-acad-object))) 'addregion (list obj))) 'Centroid))
+  (entdel (entlast))
+  (entmake (list (cons 0 "TEXT") (cons 10 pg) (assoc 7 (entget ent)) (assoc 40 (entget ent)) (cons 1 (rtos dt 2 0)))))
+(command "undo" "end")
+(princ))
+

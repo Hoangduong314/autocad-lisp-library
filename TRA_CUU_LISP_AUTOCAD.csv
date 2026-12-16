@@ -1,0 +1,124 @@
+﻿STT,Phím Tắt / Lệnh,Tên File Lisp,Đường Dẫn,Phân Loại,Tính Năng Chi Tiết
+1,ATB,ATB_AddObjectsToBlockV1-2.lsp,ATB_AddObjectsToBlockV1-2.lsp,Block,Thêm nhanh các đối tượng bên ngoài vào bên trong định nghĩa Block có sẵn.
+2,CBA,CBA_CountBlocksByAttribValue.lsp,CBA_CountBlocksByAttribValue.lsp,Block,Tiện ích quản lý và xử lý Block.
+3,CBO,CBO_Change_Block_Origin.lsp,CBO_Change_Block_Origin.lsp,Block,"Thay đổi điểm gốc (Origin) của Block nhưng GIỮ NGUYÊN 100% VỊ TRÍ các đối tượng trên bản vẽ (hỗ trợ Dynamic Block, tự động ATTSYNC, mở khóa layer)."
+5,CRB,CRB_CopyRenameBlockV1-5.lsp,CRB_CopyRenameBlockV1-5.lsp,Block,Copy block đồng thời tự động đổi tên thành block mới độc lập.
+6,DBC,DBC_DBCountV1-1.lsp,DBC_DBCountV1-1.lsp,Block,Đếm số lượng Dynamic Block theo từng trạng thái tham số (Visibility).
+7,DBLK,DBLK_DeleteBlocksV1-1.lsp,DBLK_DeleteBlocksV1-1.lsp,Block,Xóa nhanh hàng loạt Block theo tên chỉ định khỏi toàn bộ bản vẽ.
+8,DSIB,DSIB_Delete_Solid_In_Block.lsp,Favorite/DSIB_Delete_Solid_In_Block.lsp,Block,Quét và xóa sạch các đối tượng Solid / Wipeout ẩn bên trong Block.
+9,EXPM,EXPM_ExplodeM.vlx,EXPM_ExplodeM.vlx,Block,"Phá khối (Explode) các Block cứng đầu: Anonymous block (*U, *E), minser block bị khóa."
+10,MB,MB_MatchBlock.lsp,MB_MatchBlock.lsp,Block,Sao chép thuộc tính và biến đổi các block đích thành block nguồn (Match Block).
+11,MU,MU_MakeUniqueBlock.lsp,MU_MakeUniqueBlock.lsp,Block,Tách block được chọn thành định nghĩa block riêng biệt (Make Unique) không làm ảnh hưởng block cũ.
+12,QB,QB_QuickBlock.lsp,QB_QuickBlock.lsp,Block,Đóng Block nhanh từ các đối tượng chỉ bằng 1 cú click.
+13,SB,SB_SelBlk.lsp,SB_SelBlk.lsp,Block,Chọn nhanh tất cả các Block có cùng tên trên toàn bộ bản vẽ.
+14,AML,AML_AlignMLeader.lsp,AML_AlignMLeader.lsp,Dimension & Leader,Công cụ xử lý kích thước và ghi chú Leader.
+15,CD,CD_CUTDIM.lsp,Favorite/CD_CUTDIM.lsp,Dimension & Leader,Cắt ngắn chân Dim và căn thẳng hàng các đường gióng kích thước đều nhau.
+16,CD,CD_CUTDIM_Q.lsp,CD_CUTDIM_Q.lsp,Dimension & Leader,Cắt ngắn chân Dim và căn thẳng hàng các đường gióng kích thước đều nhau.
+17,CDL,CDL_Change_Dim_Layer.lsp,CDL_Change_Dim_Layer.lsp,Dimension & Leader,Chuyển toàn bộ các đối tượng kích thước về đúng Layer Dim quy chuẩn.
+18,DM,DM_Align_Mleader.lsp,DM_Align_Mleader.lsp,Dimension & Leader,Gióng hàng các đường Multileader (MLeader) thẳng hàng theo 2 điểm.
+19,FTD,FTD_Scale_Ko_Nhay_Dim.lsp,FTD_Scale_Ko_Nhay_Dim.lsp,Dimension & Leader,Scale hình vẽ mà giữ nguyên giá trị kích thước Dimension (không bị nhảy số).
+20,L2M,L2M_LeaderToMLeader.lsp,L2M_LeaderToMLeader.lsp,Dimension & Leader,Chuyển đổi Leader thường thành Multileader (MLeader).
+21,PL2ML,PL2ML_PolylineToMLeader.vlx,PL2ML_PolylineToMLeader.vlx,Dimension & Leader,Công cụ xử lý kích thước và ghi chú Leader.
+22,RTD,RTD_FilterOutDimTextLeader.lsp,RTD_FilterOutDimTextLeader.lsp,Dimension & Leader,Công cụ xử lý kích thước và ghi chú Leader.
+23,SCC,SCC_Scale_Giu_Nguyen_Dim.lsp,SCC_Scale_Giu_Nguyen_Dim.lsp,Dimension & Leader,Scale hình vẽ mà giữ nguyên giá trị kích thước Dimension (không bị nhảy số).
+24,SLD,SLD_SetLayerDim.lsp,SLD_SetLayerDim.lsp,Dimension & Leader,Chuyển toàn bộ các đối tượng kích thước về đúng Layer Dim quy chuẩn.
+25,APU,APU_AutoPurge_AllDrawings.lsp,APU_AutoPurge_AllDrawings.lsp,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+26,AV,AV_AutoCAD_AntiVirus_Protection.fas,AV_AutoCAD_AntiVirus_Protection.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+27,PDI,PDI_PurgeDictionaryItems.fas,PDI_PurgeDictionaryItems.fas,Dọn dẹp & Tối ưu,"Dọn dẹp rác dictionary, purge bản vẽ và diệt virus acad.lsp độc hại."
+28,DH,DH_DrawHatch.lsp,DH_DrawHatch.lsp,Hatch (Mặt cắt),Vẽ và tạo nhanh vùng Hatch theo pick điểm.
+29,H2L,H2L_H2LSel.lsp,H2L_H2LSel.lsp,Hatch (Mặt cắt),Chuyển đường bao Hatch thành đường Polyline/Line.
+30,H2S,H2S_Hatch2Solid.lsp,H2S_Hatch2Solid.lsp,Hatch (Mặt cắt),Chuyển nhanh toàn bộ mẫu Hatch đã chọn thành mẫu đặc màu (Solid).
+31,HB,HB_HatchB.lsp,HB_HatchB.lsp,Hatch (Mặt cắt),Tái tạo lại đường biên bao (Boundary) cho Hatch bị mất viền.
+32,HMA,HMA_MatchHatch_hma_hmna.lsp,HMA_MatchHatch_hma_hmna.lsp,Hatch (Mặt cắt),Match thuộc tính Hatch (hoặc match giữ nguyên góc xoay/tỷ lệ).
+33,MH,MH_MergeHatch.lsp,MH_MergeHatch.lsp,Hatch (Mặt cắt),Gộp nhiều vùng Hatch riêng lẻ thành 1 đối tượng Hatch duy nhất.
+34,SLH,SLH_SetLayerHatch.lsp,SLH_SetLayerHatch.lsp,Hatch (Mặt cắt),Chuyển toàn bộ Hatch sang đúng Layer quy định cho Hatch.
+35,FLAT,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,FLAT_Dua_Cao_Do_Z_Ve_0.lsp,Hình học 2D/3D,Đưa toàn bộ cao độ Z của mọi đối tượng về mặt phẳng Z=0 phẳng tuyệt đối.
+36,PKB,PKB_Plot_Khung_Ten_A1.lsp,PKB_Plot_Khung_Ten_A1.lsp,In ấn tự động,Tự động nhận diện khung tên và in ấn hàng loạt bản vẽ (Model & Layout) cực nhanh.
+37,PV,PV_PlotView_GR.lsp,PV_PlotView_GR.lsp,In ấn tự động,Tự động nhận diện khung tên và in ấn hàng loạt bản vẽ (Model & Layout) cực nhanh.
+38,TPL,TPL_Print_Multiple_Sheets.vlx,TPL_Print_Multiple_Sheets.vlx,In ấn tự động,Tự động nhận diện khung tên và in ấn hàng loạt bản vẽ (Model & Layout) cực nhanh.
+39,CX,CX_CuaXoa.lsp,CX_CuaXoa.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+40,GAP,GAP_CatNetGiao.lsp,GAP_CatNetGiao.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+41,NC,NC_NetCat.lsp,NC_NetCat.lsp,Kiến trúc - Kết cấu,"Cắt xóa tim tường mở cửa, vẽ nét cắt zíc zắc hoặc tạo khoảng hở giao nhau."
+42,BLOCK,BLOCK_COUNT.lsp,BLOCK_COUNT.lsp,Layer & Hiển thị,Quản lý và điều khiển hiển thị Layer.
+43,BYL,BYL_AllToByLayer.lsp,BYL_AllToByLayer.lsp,Layer & Hiển thị,Đưa toàn bộ độ dày nét / màu sắc về ByLayer chuẩn.
+44,CCL,CCL_Change_Color.lsp,CCL_Change_Color.lsp,Layer & Hiển thị,Quản lý và điều khiển hiển thị Layer.
+45,DHL,DHL_DelHiddenLayer.lsp,DHL_DelHiddenLayer.lsp,Layer & Hiển thị,Xóa sạch toàn bộ các Layer đang bị tắt (Off / Freeze) và đối tượng trong đó.
+46,LCB,LCB_LayerByColor.lsp,LCB_LayerByColor.lsp,Layer & Hiển thị,Tự động phân chia và chuyển layer theo màu sắc đối tượng.
+47,LV-UV,LV-UV_LockUnlockViewport.lsp,LV-UV_LockUnlockViewport.lsp,Layer & Hiển thị,Khóa nhanh (LV) hoặc mở khóa (UV) khung nhìn Viewport trong layout.
+48,VIS,VIS_HideShow.lsp,VIS_HideShow.lsp,Layer & Hiển thị,Ẩn (Hide) các đối tượng được chọn và Hiện lại (Show) khi cần.
+49,APO,APO_AdvancedPolyOutlineV1-1.lsp,Favorite/APO_AdvancedPolyOutlineV1-1.lsp,Polyline & Hình học,Tạo đường bao viền biên dạng ngoài bao bọc cụm đối tượng hoặc tạo nét đôi.
+50,C2P,C2P_CircleToPolyline.lsp,C2P_CircleToPolyline.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+51,CML,CML_Change_MLine.lsp,CML_Change_MLine.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+52,CNL,CNL_ConnectLines.lsp,CNL_ConnectLines.lsp,Polyline & Hình học,Nối các đầu mút đường thẳng chạm vào nhau.
+53,LWBL,LWBL_Lineweight_By_Layer.lsp,LWBL_Lineweight_By_Layer.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+54,ML2PL,ML2PL_MLines2PLinesV1-1.lsp,ML2PL_MLines2PLinesV1-1.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+55,MPL,MPL_MPlineV1-1.lsp,MPL_MPlineV1-1.lsp,Polyline & Hình học,Vẽ đường Polyline nhiều đoạn song song.
+56,OB2WO,OB2WO_Object2Wipeout.lsp,Favorite/OB2WO_Object2Wipeout.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+57,OLP,OLP_OutlineLWPolyline.lsp,OLP_OutlineLWPolyline.lsp,Polyline & Hình học,Tạo đường bao viền biên dạng ngoài bao bọc cụm đối tượng hoặc tạo nét đôi.
+58,OO,OO_OutlineObjectsV1-1.lsp,Favorite/OO_OutlineObjectsV1-1.lsp,Polyline & Hình học,Tạo đường bao viền biên dạng ngoài bao bọc cụm đối tượng hoặc tạo nét đôi.
+59,P2L,P2L_Polyline_To_Leader.lsp,P2L_Polyline_To_Leader.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+60,PE,PE_PeditTools.lsp,PE_PeditTools.lsp,Polyline & Hình học,Biên tập Polyline nâng cao (Pedit mở rộng & đếm đối tượng).
+61,PT,PT_PolyToolsV1-0.lsp,PT_PolyToolsV1-0.lsp,Polyline & Hình học,"Bộ công cụ nâng cao cho Polyline (đảo chiều, nắn góc, lọc đỉnh)."
+62,R2P,R2P_Region2Poly.vlx,R2P_Region2Poly.vlx,Polyline & Hình học,Chuyển đổi miền kín (Region) thành đường Polyline (LWPolyline).
+63,SL,SL_Slope_EN4all.lsp,SL_Slope_EN4all.lsp,Polyline & Hình học,Công cụ xử lý đường nét và hình học Polyline.
+64,VPO,VPO_VPOutlineV1-3.lsp,VPO_VPOutlineV1-3.lsp,Polyline & Hình học,Tạo đường bao viền biên dạng ngoài bao bọc cụm đối tượng hoặc tạo nét đôi.
+65,A2T,A2T_Att2Txt.lsp,A2T_Att2Txt.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+66,AT,AT_AlignTextV1-4.lsp,AT_AlignTextV1-4.lsp,Text & Font,"Căn lề, gióng hàng Text/MText động theo đường cong/thẳng."
+67,ATC,ATC_AlignTextToCurveV1-4.lsp,ATC_AlignTextToCurveV1-4.lsp,Text & Font,"Căn lề, gióng hàng Text/MText động theo đường cong/thẳng."
+68,CAV,CAV_CountAttributeValuesV1-1.lsp,CAV_CountAttributeValuesV1-1.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+69,CMA,CMA_ConvertMAttribute.lsp,CMA_ConvertMAttribute.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+70,COT,COT_Convert_Old_Table.lsp,COT_Convert_Old_Table.lsp,Text & Font,Chuyển đổi bảng kẻ từ Line/Text cũ sang đối tượng AutoCAD Table chuẩn.
+71,CTS,CTS_ChangeTextStyleProps.lsp,CTS_ChangeTextStyleProps.lsp,Text & Font,"Đổi hàng loạt thuộc tính của Text Style (Font, hệ số co dãn, chiều cao)."
+72,CTX,CTX_CopySwapTextV1-8.lsp,CTX_CopySwapTextV1-8.lsp,Text & Font,Sao chép đè hoặc hoán đổi (Swap) nội dung giữa 2 Text bất kỳ.
+73,CVF,CVF_ConvertFont.vlx,CVF_ConvertFont.vlx,Text & Font,"Chuyển đổi bảng mã phông chữ tiếng Việt (TCVN3, VNI sang Unicode)."
+74,DTA,DTA_DynamicTextAlignV1-6.lsp,DTA_DynamicTextAlignV1-6.lsp,Text & Font,"Căn lề, gióng hàng Text/MText động theo đường cong/thẳng."
+75,FF,FF_FixFont.lsp,FF_FixFont.lsp,Text & Font,"Sửa lỗi font chữ tiếng Việt, tự động khôi phục font style chuẩn."
+76,MET,MET_EditText.lsp,MET_EditText.lsp,Text & Font,Sửa nội dung chuỗi Text liên tục bằng cách click chuột.
+77,MTP,MTP_MatchTextProps.lsp,MTP_MatchTextProps.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+78,MTS,MTS_MergeTextStyle.lsp,MTS_MergeTextStyle.lsp,Text & Font,Gộp các kiểu Text Style trùng lặp về một kiểu chuẩn duy nhất.
+79,SLT,SLT_SetLayerText.lsp,SLT_SetLayerText.lsp,Text & Font,Chuyển toàn bộ Text sang đúng Layer quy định cho chữ.
+80,SRX,SRX_SRXTEXT.vlx,SRX_SRXTEXT.vlx,Text & Font,Tìm kiếm và thay thế Text/MText/Attribute hàng loạt cực mạnh bằng Regex.
+81,SSETVAL,SSETVAL__v100__Select_Block_from_Attribute_Value.lsp,SSETVAL__v100__Select_Block_from_Attribute_Value.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+82,T2E,T2E_Text2Elev.vlx,T2E_Text2Elev.vlx,Text & Font,Gán cao độ Z cho điểm/đối tượng từ nội dung Text số.
+83,T2P,T2P_Txt2Pt.lsp,T2P_Txt2Pt.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+84,T2T,T2T_Txt2Tag.lsp,T2T_Txt2Tag.lsp,Text & Font,"Công cụ định dạng, căn gióng và biên tập chữ Text."
+85,AF,AF_LengthAreaFieldV1-3.lsp,AF_LengthAreaFieldV1-3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+86,BL-TL,BL-TL_LispTatLop.lsp,BL-TL_LispTatLop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+87,BOX,BOX_BoxObj.lsp,BOX_BoxObj.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+88,C2E,C2E_CircleToEllipse.lsp,C2E_CircleToEllipse.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+89,C2L,C2L_Copy2LayoutsV1-1.lsp,C2L_Copy2LayoutsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+90,CFU,CFU_Chuyen unicode.lsp,CFU_Chuyen unicode.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+91,CKC,CKC_ChenKhoangCach.lsp,CKC_ChenKhoangCach.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+92,COUNT,COUNT_CountV1-5.lsp,COUNT_CountV1-5.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+93,CPS,CPS_CopyGiaSo.lsp,CPS_CopyGiaSo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+94,CS,CS_ChainSelV1-1.lsp,Favorite/CS_ChainSelV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+95,D1,D1_Lisp_Cua.lsp,D1_Lisp_Cua.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+96,DF,DF_CopyOffset_DF.lsp,DF_CopyOffset_DF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+97,DO,DO_DynOffV2-1.lsp,DO_DynOffV2-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+98,FO,FO_FieldObjectsV1-1.lsp,FO_FieldObjectsV1-1.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+99,FOO,FOO_Foo.lsp,FOO_Foo.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+100,GG,GG_gg.lsp,GG_gg.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+101,HA,HA_ha1_ha2.lsp,HA_ha1_ha2.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+102,IST,IST_ist.lsp,IST_ist.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+103,LCON,LCON_LispConlection.vlx,LCON_LispConlection.vlx,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+104,LISP,edate.scr,edate.scr,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+105,MM,MM_MakeMore.lsp,MM_MakeMore.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+106,NPL,NPL_NoiPL.lsp,NPL_NoiPL.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+107,PTM,PTM_PtManagerV2-4.lsp,PTM_PtManagerV2-4.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+108,RLTF,RLTF_RLTF.lsp,RLTF_RLTF.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+109,RO,RO_XoayGocNhanh_Lisp3.lsp,RO_XoayGocNhanh_Lisp3.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+110,RSC,RSC_Reset_Scale.lsp,RSC_Reset_Scale.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+111,SPIN,SPIN_SPIN.lsp,SPIN_SPIN.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+112,SSD,SSD_SSD.lsp,SSD_SSD.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+113,STT,STT_stt.lsp,STT_stt.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+114,TH,TH_Lisp_Cad_Tong_Hop.lsp,TH_Lisp_Cad_Tong_Hop.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+115,TKH,TKH_tkh_do_ha.lsp,TKH_tkh_do_ha.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+116,TKK,TKK_tkk.lsp,TKK_tkk.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+117,TL,TL_TinhChieuDai_tl.lsp,TL_TinhChieuDai_tl.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+118,XR,XR_XrefRename.lsp,XR_XrefRename.lsp,Tiện ích khác,Tiện ích biên tập bản vẽ AutoCAD.
+119,BFIND,BFIND_BFindV2-0.lsp,BFIND_BFindV2-0.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+120,CS,CS_CreateSimilar.lsp,CS_CreateSimilar.lsp,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+121,SBB,SBB_ScaleBB.vlx,SBB_ScaleBB.vlx,Tiện ích vẽ nhanh,"Các tiện ích vẽ nhanh: Bounding box scale, Create Similar, Wipeout, Tìm kiếm."
+122,TD,TD_Lay_Toa_Do_VN2000.vlx,TD_Lay_Toa_Do_VN2000.vlx,Trắc địa & Tọa độ,"Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng."
+123,TD2PL,TD2PL_TD2PL.lsp,TD2PL_TD2PL.lsp,Trắc địa & Tọa độ,"Trích xuất tọa độ VN-2000 và tự động xuất bảng kê tọa độ ranh đất, cọc móng."
+124,NINC,NINC_NumIncV3-3.lsp,NINC_NumIncV3-3.lsp,Đánh số tự động,Đánh số thứ tự tự động tăng dần (Number Increment) cho Text/Block.

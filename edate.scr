@@ -1,0 +1,14 @@
+(vl-load-com)
+(defun c:et (/ a)
+(command "_.qsave")
+(setq file (strcat "C:\\Your Storage Folder\\"
+(vl-filename-base (getvar 'DWGNAME))
+"-"
+(menucmd "m=$(edtime,0,dd.mo.yy-H.MM)")
+
+)
+)
+(command "-etransmit" "_c" file)
+(princ)
+)
+(c:et)
