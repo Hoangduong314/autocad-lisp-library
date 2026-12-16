@@ -1,6 +1,6 @@
 # ⚡ BẢNG TRA CỨU LISP AUTOCAD & PHÍM TẮT
 
-> 124 tiện ích · tự sinh lúc 16/12/2026 — đừng sửa tay, sửa `TRA_CUU_LISP_AUTOCAD.csv` rồi chạy `python tools/build_catalog.py`.
+> 116 tiện ích · tự sinh lúc 16/12/2026 — đừng sửa tay, sửa `TRA_CUU_LISP_AUTOCAD.csv` rồi chạy `python tools/build_catalog.py`.
 > Bảng tra cứu trực quan (tìm kiếm, copy lệnh, tải từng file): [`TRA_CUU_LISP_AUTOCAD.html`](TRA_CUU_LISP_AUTOCAD.html) · [CSV cho Excel](TRA_CUU_LISP_AUTOCAD.csv)
 
 **Cách cài:** `APPLOAD` (hoặc kéo thả file vào AutoCAD) → chọn file `.lsp` / `.vlx` / `.fas`. Muốn tự nạp mỗi lần mở CAD: `APPLOAD` → *Startup Suite*.
@@ -8,11 +8,11 @@
 ## Mục lục
 
 - [Block (12)](#block)
-- [Dimension & Leader (11)](#dimension--leader)
+- [Dimension & Leader (8)](#dimension--leader)
 - [Text & Font (21)](#text--font)
 - [Hatch (Mặt cắt) (8)](#hatch-mặt-cắt)
 - [Polyline & Hình học (16)](#polyline--hình-học)
-- [Layer & Hiển thị (7)](#layer--hiển-thị)
+- [Layer & Hiển thị (6)](#layer--hiển-thị)
 - [In ấn tự động (3)](#in-ấn-tự-động)
 - [Trắc địa & Tọa độ (2)](#trắc-địa--tọa-độ)
 - [Kiến trúc - Kết cấu (3)](#kiến-trúc---kết-cấu)
@@ -20,7 +20,7 @@
 - [Dọn dẹp & Tối ưu (3)](#dọn-dẹp--tối-ưu)
 - [Hình học 2D/3D (1)](#hình-học-2d3d)
 - [Tiện ích vẽ nhanh (3)](#tiện-ích-vẽ-nhanh)
-- [Tiện ích khác (33)](#tiện-ích-khác)
+- [Tiện ích khác (29)](#tiện-ích-khác)
 
 ## Block
 
@@ -45,15 +45,12 @@
 |---|---|---|
 | `AML` | [AML_AlignMLeader.lsp](AML_AlignMLeader.lsp) | Công cụ xử lý kích thước và ghi chú Leader. |
 | `CD` | [CD_CUTDIM.lsp](Favorite/CD_CUTDIM.lsp) | Cắt ngắn chân Dim và căn thẳng hàng các đường gióng kích thước đều nhau. |
-| `CD` | [CD_CUTDIM_Q.lsp](CD_CUTDIM_Q.lsp) | Cắt ngắn chân Dim và căn thẳng hàng các đường gióng kích thước đều nhau. |
 | `CDL` | [CDL_Change_Dim_Layer.lsp](CDL_Change_Dim_Layer.lsp) | Chuyển toàn bộ các đối tượng kích thước về đúng Layer Dim quy chuẩn. |
 | `DM` | [DM_Align_Mleader.lsp](DM_Align_Mleader.lsp) | Gióng hàng các đường Multileader (MLeader) thẳng hàng theo 2 điểm. |
-| `FTD` | [FTD_Scale_Ko_Nhay_Dim.lsp](FTD_Scale_Ko_Nhay_Dim.lsp) | Scale hình vẽ mà giữ nguyên giá trị kích thước Dimension (không bị nhảy số). |
 | `LEADERTOMLEADER / TEXTTOMLEADER / TML / TTML` | [L2M_LeaderToMLeader.lsp](L2M_LeaderToMLeader.lsp) | Chuyển đổi Leader thường thành Multileader (MLeader). |
 | `PL2ML` | [PL2ML_PolylineToMLeader.vlx](PL2ML_PolylineToMLeader.vlx) | Công cụ xử lý kích thước và ghi chú Leader. |
 | `RTD` | [RTD_FilterOutDimTextLeader.lsp](RTD_FilterOutDimTextLeader.lsp) | Công cụ xử lý kích thước và ghi chú Leader. |
 | `SCC` | [SCC_Scale_Giu_Nguyen_Dim.lsp](SCC_Scale_Giu_Nguyen_Dim.lsp) | Scale hình vẽ mà giữ nguyên giá trị kích thước Dimension (không bị nhảy số). |
-| `SLD` | [SLD_SetLayerDim.lsp](SLD_SetLayerDim.lsp) | Chuyển toàn bộ các đối tượng kích thước về đúng Layer Dim quy chuẩn. |
 
 ## Text & Font
 
@@ -119,7 +116,6 @@
 
 | Lệnh | Tệp | Mô tả |
 |---|---|---|
-| `recount` | [BLOCK_COUNT.lsp](BLOCK_COUNT.lsp) | Quản lý và điều khiển hiển thị Layer. |
 | `AllToByLayer` | [BYL_AllToByLayer.lsp](BYL_AllToByLayer.lsp) | Đưa toàn bộ độ dày nét / màu sắc về ByLayer chuẩn. |
 | `CCL` | [CCL_Change_Color.lsp](CCL_Change_Color.lsp) | Quản lý và điều khiển hiển thị Layer. |
 | `DelHiddenLayers` | [DHL_DelHiddenLayer.lsp](DHL_DelHiddenLayer.lsp) | Xóa sạch toàn bộ các Layer đang bị tắt (Off / Freeze) và đối tượng trong đó. |
@@ -192,15 +188,12 @@
 | `COUNT` | [COUNT_CountV1-5.lsp](COUNT_CountV1-5.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `CPS` | [CPS_CopyGiaSo.lsp](CPS_CopyGiaSo.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `CS` | [CS_ChainSelV1-1.lsp](Favorite/CS_ChainSelV1-1.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
-| `D1` | [D1_Lisp_Cua.lsp](D1_Lisp_Cua.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `DF` | [DF_CopyOffset_DF.lsp](DF_CopyOffset_DF.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `DynOff` | [DO_DynOffV2-1.lsp](DO_DynOffV2-1.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `fieldobjects` | [FO_FieldObjectsV1-1.lsp](FO_FieldObjectsV1-1.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
-| `FOO` | [FOO_Foo.lsp](FOO_Foo.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `GG` | [GG_gg.lsp](GG_gg.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `HA1 / HA2` | [HA_ha1_ha2.lsp](HA_ha1_ha2.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `IST` | [IST_ist.lsp](IST_ist.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
-| `LCON` | [LCON_LispConlection.vlx](LCON_LispConlection.vlx) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `MM` | [MM_MakeMore.lsp](MM_MakeMore.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `jj` | [NPL_NoiPL.lsp](NPL_NoiPL.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `PTM` | [PTM_PtManagerV2-4.lsp](PTM_PtManagerV2-4.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
@@ -210,7 +203,6 @@
 | `SPIN` | [SPIN_SPIN.lsp](SPIN_SPIN.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `SSD` | [SSD_SSD.lsp](SSD_SSD.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `STT` | [STT_stt.lsp](STT_stt.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
-| `12 / LAYSET / LAYCUR / 2` | [TH_Lisp_Cad_Tong_Hop.lsp](TH_Lisp_Cad_Tong_Hop.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `TKH` | [TKH_tkh_do_ha.lsp](TKH_tkh_do_ha.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `TKK` | [TKK_tkk.lsp](TKK_tkk.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |
 | `TL` | [TL_TinhChieuDai_tl.lsp](TL_TinhChieuDai_tl.lsp) | Tiện ích biên tập bản vẽ AutoCAD. |

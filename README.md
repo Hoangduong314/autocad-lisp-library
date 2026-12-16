@@ -1,6 +1,6 @@
 # AutoCAD LISP Library
 
-Bộ sưu tập tiện ích LISP cho AutoCAD: **112 file `.lsp` (mã nguồn AutoLISP)**, **10 `.vlx`**, **2 `.fas`**, cùng bảng tra cứu lệnh và thư mục `Favorite/` gồm 9 lisp dùng thường xuyên.
+Bộ sưu tập tiện ích LISP cho AutoCAD: **105 file `.lsp` (mã nguồn AutoLISP)**, **9 `.vlx`**, **2 `.fas`**, cùng bảng tra cứu lệnh và thư mục `Favorite/` gồm 9 lisp dùng thường xuyên.
 
 ## Bảng tra cứu
 
@@ -38,7 +38,7 @@ Quy tắc đặt tên file: `[Tiền tố]_[Tên mô tả][_Phiên bản].lsp`, 
 
 ```
 .
-├── *.lsp, *.vlx, *.fas     # 124 tiện ích (đặt trực tiếp trong thư mục gốc)
+├── *.lsp, *.vlx, *.fas     # 116 tiện ích (đặt trực tiếp trong thư mục gốc)
 ├── Favorite/                # 9 lisp dùng thường xuyên (CBO, APO, CS_CreateSimilar…)
 ├── DANH_SACH_LISP_AUTOCAD.md
 ├── TRA_CUU_LISP_AUTOCAD.html
@@ -53,4 +53,4 @@ Quy tắc đặt tên file: `[Tiền tố]_[Tên mô tả][_Phiên bản].lsp`, 
 
 - Bản quyền và tác giả của từng tiện ích được giữ nguyên trong phần header của file.
 - Không đưa vào repo: file nén `IN HANG LOAT mpl2.rar` (chứa bộ cài + patch của phần mềm thương mại khác) và `ewqeqw.xps` (bản plot thừa).
-- File gốc được lưu tại `G:\My Drive\Libraries\Autocad\Lisp`; các liên kết trong `DANH_SACH_LISP_AUTOCAD.md` đã được đổi sang đường dẫn tương đối để mở được trực tiếp trên GitHub.
+- Đây là bản chính của bộ LISP: thư mục gốc trên Google Drive (`G:\My Drive\Libraries\Autocad\Lisp`) đã được xoá; repo này là bản chính thức. Các file đã bỏ khỏi bộ (bản trùng/cũ, file tổng hợp chồng lệnh) vẫn xem lại được trong lịch sử git.
