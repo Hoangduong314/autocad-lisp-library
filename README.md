@@ -19,16 +19,34 @@ Bộ sưu tập tiện ích LISP cho AutoCAD: **112 file `.lsp` (mã nguồn Aut
 
 > `.vlx` / `.fas` là bản đã biên dịch, chỉ chạy trên phiên bản AutoCAD tương thích. Với `.lsp` nên nạp bản nguồn nếu muốn xem/sửa mã.
 
+## Cập nhật bảng tra cứu
+
+Bảng tra cứu được **tự sinh** từ nội dung thư viện bằng `tools/build_catalog.py`:
+
+- Quét toàn bộ `*.lsp`, `*.scr`, `*.vlx`, `*.fas` (gốc + `Favorite/`).
+- Đọc lệnh thật trong code (`(defun c:XXX)`), tự thêm file mới vào bảng.
+- Lấy **mô tả + phân loại** từ `TRA_CUU_LISP_AUTOCAD.csv` (cột *Phân Loại*, *Tính Năng Chi Tiết* — sửa tay bằng Excel được).
+- Ghi lại CSV + `DANH_SACH_LISP_AUTOCAD.md` + `TRA_CUU_LISP_AUTOCAD.html` (template ở `tools/template.html`).
+
+Chạy tay: `python tools/build_catalog.py`
+
+Tự động: workflow [`.github/workflows/build-catalog.yml`](.github/workflows/build-catalog.yml) chạy mỗi lần push thêm/sửa/xoá file lisp, rồi tự commit 3 file kết quả.
+
+Quy tắc đặt tên file: `[Tiền tố]_[Tên mô tả][_Phiên bản].lsp`, file nên có `(defun c:LENH ...)` đúng lệnh muốn dùng.
+
 ## Cấu trúc
 
 ```
 .
 ├── *.lsp, *.vlx, *.fas     # 124 tiện ích (đặt trực tiếp trong thư mục gốc)
-├── Favorite/               # 9 lisp dùng thường xuyên (CBO, APO, CS_CreateSimilar…)
-├── edate.scr               # script AutoCAD
+├── Favorite/                # 9 lisp dùng thường xuyên (CBO, APO, CS_CreateSimilar…)
 ├── DANH_SACH_LISP_AUTOCAD.md
 ├── TRA_CUU_LISP_AUTOCAD.html
-└── TRA_CUU_LISP_AUTOCAD.csv
+├── TRA_CUU_LISP_AUTOCAD.csv
+├── tools/
+│   ├── build_catalog.py     # sinh 3 file bảng tra cứu
+│   └── template.html        # giao diện bảng tra cứu
+└── .github/workflows/build-catalog.yml
 ```
 
 ## Ghi chú
