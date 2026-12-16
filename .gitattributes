@@ -1,0 +1,4 @@
+# Giữ file sinh tự động luôn dùng xuống dòng LF để tránh git báo sửa giả trên Windows
+TRA_CUU_LISP_AUTOCAD.csv text eol=lf
+TRA_CUU_LISP_AUTOCAD.html text eol=lf
+DANH_SACH_LISP_AUTOCAD.md text eol=lf
